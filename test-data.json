@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Fresh Vegetables",
+    "type": "vegetables",
+    "quantity": 10,
+    "expiryTime": "2026-04-10T18:00:00Z",
+    "location": "Downtown Market",
+    "price": 5,
+    "provider": "Green Grocer"
+  },
+  {
+    "title": "Bread & Pastries",
+    "type": "bakery",
+    "quantity": 15,
+    "expiryTime": "2026-04-10T20:00:00Z",
+    "location": "City Bakery",
+    "price": 0,
+    "provider": "City Bakery"
+  },
+  {
+    "title": "Mixed Fruits",
+    "type": "fruits",
+    "quantity": 8,
+    "expiryTime": "2026-04-10T17:00:00Z",
+    "location": "Fresh Market",
+    "price": 3,
+    "provider": "Fresh Market"
+  }
+]
